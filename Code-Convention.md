@@ -61,13 +61,13 @@ else {
 }
 ```
 
-### 최대 줄 길이
+### ㄱ. 최대 줄 길이
 
 - 한 줄은 최대 99자를 넘지 않아야 합니다.
 
    - Xcode의 Preferences → Text Editing → Display의 'Page guide at column' 옵션을 활성화하고 99자로 설정하면 편리합니다.
 
-### 빈 줄
+### ㄴ. 빈 줄
 
 - MARK 구문 아래에는 공백이 필요합니다.
 
@@ -83,7 +83,7 @@ override func menuButtonDidTap() {
 }
 ```
 
-### 임포트
+### ㄷ. 임포트
 
 - 모듈 임포트는 알파벳 순으로 정렬합니다. 내장 프레임워크를 먼저 임포트하고, 빈 줄로 구분하여 서드파티 프레임워크를 임포트합니다.
 
@@ -144,7 +144,7 @@ func getName(for user: User) -> String?
     ```
 
 
-### 열거형
+### ㄱ. 열거형
 
 - enum의 각 case에는 lowerCamelCase를 사용합니다.
 
@@ -166,7 +166,7 @@ func getName(for user: User) -> String?
     }
     ```
 
-### 약어
+### ㄴ. 약어
 
 - 약어로 시작하는 경우 소문자로 표기하고, 그 외의 경우에는 항상 대문자로 표기합니다.
 
