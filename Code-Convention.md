@@ -3,9 +3,9 @@
 
 <br>
 
-# 코드 레이아웃
+# ✨ 코드 레이아웃
 
-## 들여쓰기 및 띄워쓰기
+## 1. 들여쓰기 및 띄워쓰기
 
 - 콜론(:)을 쓸 때에는 콜론의 오른쪽에만 공백을 둡니다.
 
@@ -13,7 +13,7 @@
 let names: [String: String]?
 ```
 
-## 줄바꿈
+## 2. 줄바꿈
 
 - 함수를 호출하는 코드가 최대 길이를 초과하는 경우에는 파라미터 이름을 기준으로 줄바꿈합니다.
 
@@ -98,14 +98,14 @@ import URLNavigator
 
 <br>
 
-# 네이밍
+# ✨ 네이밍
 
-## 클래스
+## 1. 클래스
 
 - 클래스 이름에는 UpperCamelCase를 사용합니다.
 - 클래스 이름에는 접두사Prefix를 붙이지 않습니다.
 
-## 함수
+## 2. 함수
 
 - 함수 이름에는 lowerCamelCase를 사용합니다.
 - 함수 이름 앞에는 되도록이면 get을 붙이지 않습니다.
@@ -122,11 +122,11 @@ func name(for user: User) -> String?
 func getName(for user: User) -> String?
 ```
 
-### 변수
+## 3. 변수
 
 - 변수 이름에는 lowerCamelCase를 사용합니다.
 
-### 상수
+## 4. 상수
 
 - 상수 이름에는 lowerCamelCase를 사용합니다.
 
@@ -188,7 +188,7 @@ func getName(for user: User) -> String?
     let URLString: String?
     ```
 
-### Delegate
+## 5. Delegate
 
 - Delegate 메서드는 프로토콜명으로 네임스페이스를 구분합니다.
 
@@ -214,13 +214,13 @@ func getName(for user: User) -> String?
     ```
 
 
-## 클로저, 클래스와 구조체, 타입, 프로그래밍 권장 사항
+## 6. 클로저, 클래스와 구조체, 타입, 프로그래밍 권장 사항
 
 - 그대로 채택
 
 <br>
 
-# 주석
+# ✨ 주석
 
 - `//`를 사용해서 다른 팀원의 참고용으로 표시할 주석을 남깁니다. 코드를 알아보기 어렵다고 예측되는 곳에만 주석을 표시합니다.
 
