@@ -1,5 +1,5 @@
 
-👻 [StyleShare - swift style guide](https://github.com/StyleShare/swift-style-guide) 을 참고하여 함께 토의해 필요한 부분만 채택하였습니다.
+👻 [StyleShare - swift style guide](https://github.com/StyleShare/swift-style-guide) 을 참고하여 함께 토의했으며, 필요한 부분만 채택하였습니다.
 
 <br>
 
