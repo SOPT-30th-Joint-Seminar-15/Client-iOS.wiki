@@ -69,7 +69,7 @@ else {
 
 ### ㄴ. 빈 줄
 
-- MARK 구문 아래에는 공백이 필요합니다.
+- MARK 구문 위에는 공백이 필요합니다.
 
 ```swift
 // MARK: Layout
