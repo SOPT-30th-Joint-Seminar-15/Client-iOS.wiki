@@ -227,10 +227,10 @@ func getName(for user: User) -> String?
    - 예시
 
     ```swift
-    /// 사용자 프로필을 그려주는 뷰
+    // 사용자 프로필을 그려주는 뷰
     class ProfileView: UIView {
 
-      /// 사용자 닉네임을 그려주는 라벨
+      // 사용자 닉네임을 그려주는 라벨
       var nameLabel: UILabel!
     }
     ```
@@ -242,8 +242,8 @@ func getName(for user: User) -> String?
    - 예시
 
     ```swift
-    // MARK: Init
 
+    // MARK: Init
     override init(frame: CGRect) {
       // doSomething()
     }
@@ -254,14 +254,12 @@ func getName(for user: User) -> String?
 
 
     // MARK: Layout
-
     override func layoutSubviews() {
       // doSomething()
     }
 
 
     // MARK: Actions
-
     override func menuButtonDidTap() {
       // doSomething()
     }
