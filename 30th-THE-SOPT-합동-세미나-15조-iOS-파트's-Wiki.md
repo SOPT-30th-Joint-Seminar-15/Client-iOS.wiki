@@ -1,1 +1,2 @@
 - [코드 컨벤션](https://github.com/SOPT-30th-Joint-Seminar-15/Client-iOS/wiki/Code-Convention)
+- [마크구문 컨벤션(https://github.com/SOPT-30th-Joint-Seminar-15/Client-iOS/wiki/MARK-Syntax-Convention)
